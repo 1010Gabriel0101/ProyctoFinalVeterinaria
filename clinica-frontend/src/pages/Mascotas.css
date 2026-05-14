@@ -1,0 +1,211 @@
+/* Contenedor Principal */
+.propietarios-container {
+    padding: 20px;
+    background-color: #0d1117;
+    min-height: 100vh;
+}
+
+/* Encabezado */
+.header-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 25px;
+    border-bottom: 1px solid #30363d;
+    padding-bottom: 15px;
+}
+
+.header-section h2 {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Botones de Acción Superior */
+.btn-add {
+    padding: 10px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    transition: all 0.3s ease;
+    box-shadow: 0 0 10px rgba(255, 0, 255, 0.3);
+}
+
+.btn-add:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 0 20px rgba(255, 0, 255, 0.5);
+    filter: brightness(1.2);
+}
+
+/* Tabla Estilo Neón */
+.table-responsive {
+    background: #161b22;
+    border-radius: 12px;
+    padding: 10px;
+    border: 1px solid #30363d;
+    overflow-x: auto;
+}
+
+.custom-table {
+    width: 100%;
+    border-collapse: collapse;
+    color: #c9d1d9;
+    text-align: left;
+}
+
+.custom-table th {
+    padding: 15px;
+    border-bottom: 2px solid #30363d;
+    color: #8b949e;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+}
+
+.custom-table td {
+    padding: 12px 15px;
+    border-bottom: 1px solid #21262d;
+    vertical-align: middle;
+}
+
+.custom-table tr:hover {
+    background-color: rgba(255, 255, 255, 0.03);
+}
+
+/* Avatar de Mascota */
+.avatar-frame {
+    width: 45px;
+    height: 45px;
+    border-radius: 50%;
+    overflow: hidden;
+    background-color: #0d1117;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 0 8px rgba(255, 0, 255, 0.4);
+}
+
+.avatar-frame img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* Botones de Fila (Edit/Delete) */
+.btn-edit {
+    background: rgba(0, 212, 255, 0.1);
+    color: #00d4ff;
+    border: 1px solid #00d4ff;
+    padding: 6px;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.2s;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.btn-edit:hover {
+    background: #00d4ff;
+    color: #000;
+}
+
+/* BOTÓN ELIMINAR (ROJO ORIGINAL) */
+.btn-delete {
+  color: #ff4d4d !important;
+  background-color: rgba(255, 77, 77, 0.1) !important;
+  border: 1px solid #ff4d4d !important;
+  padding: 8px;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-delete:hover {
+  background-color: #ff4d4d !important;
+  color: #fff !important;
+  box-shadow: 0 0 15px rgba(255, 77, 77, 0.6) !important;
+}
+/* Modal */
+.modal-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.85);
+    backdrop-filter: blur(5px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.modal-content {
+    background: #161b22;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    box-shadow: 0 0 30px rgba(0, 0, 0, 0.5);
+}
+
+.modal-content h3 {
+    margin-top: 0;
+    margin-bottom: 20px;
+    text-align: center;
+    text-transform: uppercase;
+}
+
+/* Formulario dentro del Modal */
+.form-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+}
+
+.modal-content input, 
+.modal-content select, 
+.modal-content textarea {
+    background: #0d1117;
+    border: 1px solid #30363d;
+    color: #fff;
+    padding: 12px;
+    border-radius: 8px;
+    outline: none;
+    transition: 0.3s;
+    font-size: 0.95rem;
+}
+
+.modal-content input:focus, 
+.modal-content select:focus {
+    border-color: #ff00ff;
+    box-shadow: 0 0 5px rgba(255, 0, 255, 0.3);
+}
+
+.modal-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 25px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .form-grid {
+        grid-template-columns: 1fr;
+    }
+    
+    .header-section {
+        flex-direction: column;
+        gap: 15px;
+        text-align: center;
+    }
+}

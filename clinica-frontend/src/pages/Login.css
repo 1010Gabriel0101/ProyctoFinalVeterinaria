@@ -1,0 +1,114 @@
+/* Login.css - Versión corregida sin encimamientos */
+
+.login-wrapper {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #0d1117;
+    background-image: radial-gradient(circle at center, #161b22 0%, #0d1117 100%);
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.login-box {
+    background: #161b22;
+    padding: 40px;
+    border-radius: 15px;
+    width: 100%;
+    max-width: 400px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5);
+    border: 1px solid #30363d;
+    text-align: center;
+}
+
+.login-header h1 {
+    color: #00d4ff;
+    font-size: 1.8rem;
+    margin-bottom: 5px;
+    letter-spacing: 2px;
+    text-shadow: 0 0 10px rgba(0, 212, 255, 0.3);
+}
+
+.login-header p {
+    color: #8b949e;
+    font-size: 0.9rem;
+    margin-bottom: 35px;
+}
+
+/* --- ESTA ES LA PARTE CLAVE --- */
+
+.input-group {
+    position: relative; /* Esto permite que el icono flote adentro */
+    margin-bottom: 20px;
+    width: 100%;
+    display: flex;
+    align-items: center;
+}
+
+.input-group .icon {
+    position: absolute;
+    left: 15px;      /* Distancia desde el borde izquierdo */
+    color: #58a6ff;
+    z-index: 5;      /* Capa superior */
+    pointer-events: none;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.input-group input {
+    width: 100% !important;
+    /* PADDING IZQUIERDO DE 55PX: Obliga al texto a empezar muy a la derecha */
+    padding: 14px 15px 14px 55px !important; 
+    
+    background: #0d1117;
+    border: 1px solid #30363d;
+    border-radius: 10px;
+    color: #fff;
+    font-size: 1rem;
+    outline: none;
+    transition: all 0.3s ease;
+    box-sizing: border-box; /* Evita que el input se salga del cuadro */
+}
+
+/* --- FIN DE LA PARTE CLAVE --- */
+
+.input-group input:focus {
+    border-color: #00d4ff;
+    box-shadow: 0 0 12px rgba(0, 212, 255, 0.2);
+}
+
+.error-message {
+    color: #ff4d4d;
+    background: rgba(255, 77, 77, 0.1);
+    padding: 12px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 0.85rem;
+    border: 1px solid rgba(255, 77, 77, 0.2);
+}
+
+.login-btn {
+    width: 100%;
+    padding: 15px;
+    background: linear-gradient(90deg, #00d4ff, #9d50bb);
+    border: none;
+    border-radius: 10px;
+    color: #fff;
+    font-weight: 700;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.login-btn:hover {
+    filter: brightness(1.2);
+    transform: translateY(-2px);
+}
+
+.login-footer {
+    margin-top: 30px;
+    font-size: 0.75rem;
+    color: #484f58;
+    border-top: 1px solid #30363d;
+    padding-top: 20px;
+}

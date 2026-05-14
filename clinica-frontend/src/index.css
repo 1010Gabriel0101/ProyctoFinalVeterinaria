@@ -1,0 +1,30 @@
+:root {
+  --bg-dark: #0d1117;        /* Fondo azul muy oscuro */
+  --bg-card: #161b22;        /* Fondo de tarjetas/login */
+  --neon-green: #00ff88;     /* Verde eléctrico (Cables) */
+  --neon-blue: #00d4ff;      /* Azul cian (Botones) */
+  --neon-purple: #9d50bb;    /* Morado (Detalles) */
+  --text-main: #e6edf3;      /* Blanco grisáceo para texto */
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-dark);
+  color: var(--text-main);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* Un estilo rápido para botones neón que usaremos luego */
+.btn-neon-blue {
+  background-color: transparent;
+  border: 1px solid var(--neon-blue);
+  color: var(--neon-blue);
+  transition: 0.3s;
+  box-shadow: 0 0 10px rgba(0, 212, 255, 0.2);
+}
+
+.btn-neon-blue:hover {
+  background-color: var(--neon-blue);
+  color: var(--bg-dark);
+  box-shadow: 0 0 20px var(--neon-blue);
+}
